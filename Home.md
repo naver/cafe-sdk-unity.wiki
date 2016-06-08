@@ -1,11 +1,11 @@
-This page is guide document of NAVER CAFE SDK for Android
+This page is guide document of NAVER CAFE SDK for Unity
 
 * [Introduction Page](http://m.cafe.naver.com/cafe/sdk)
 * [Introduction Video]()
 * [Update Notes](https://github.com/naver/cafe-sdk-android/blob/master/CHANGELOG.md)
 
 ----
-### **Android Guide**
+### **Unity Guide**
 
 ### [한국어]()
 
