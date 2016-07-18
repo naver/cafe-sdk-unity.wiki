@@ -1,3 +1,3 @@
  Other NAVER CAFE SDK Documents.
 
-[Unreal](http://naver.com), [Cocos-2dx](http://naver.com), [Android](http://naver.com), [iOS](http://naver.com)
+ Unreal](https://github.com/naver/cafe-sdk-unreal/wiki), [Cocos-2dx](https://github.com/naver/cafe-sdk-cocos2dx/wiki), [Android](https://github.com/naver/cafe-sdk-android/wiki), [iOS](https://github.com/naver/cafe-sdk-ios/wiki)
