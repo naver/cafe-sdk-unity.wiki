@@ -110,7 +110,7 @@ public void executeArticle(int articleId)
 
 네이버카페SDK를 글쓰기 작성 화면으로 실행
 
-public static void executeArticlePost(int menuId, String subject, String content)
+public static void executeArticlePost(int menuId, string subject, string content)
 
 ```c#
 
@@ -130,7 +130,7 @@ public static void executeArticlePost(int menuId, String subject, String content
 
 네이버카페SDK를 이미지 첨부 글쓰기 작성 화면으로 실행
 
-public static void executeArticlePostWithImage(int menuId, String subject, String content, String filePath)
+public static void executeArticlePostWithImage(int menuId, string subject, string content, string filePath)
 
 ```c#
 
@@ -151,7 +151,7 @@ public static void executeArticlePostWithImage(int menuId, String subject, Strin
 
 네이버카페SDK를 동영상 첨부 글쓰기 작성 화면으로 실행
 
-public static void executeArticlePostWithVideo(int menuId, String subject, String content, String filePath)
+public static void executeArticlePostWithVideo(int menuId, string subject, string content, string filePath)
 
 ```c#
 
