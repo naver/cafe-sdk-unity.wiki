@@ -24,10 +24,20 @@ class OnClickAppSchemeBannerListener : AndroidJavaProxy {
 
 --
 **iOS**
+
+관리메뉴 배너에 등록한 Scheme을 Info.plist LSApplicationQueriesSchemes 항목에 추가하고, application delegate에서 처리한다.
+
 ```objc
 - (BOOL)application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation {
 ...
 //관리 메뉴에서 등록된 Scheme을 AppDelegate에서 처리합니다.
+//ex : gLinkSample://test
+    if ([[url scheme] isEqualToString:@"gLinkSample"]) {
+        if ([[url host] isEqualToString:@"test"]) {
+            //todo
+        }
+    }
+
 ...
 }
 ```
